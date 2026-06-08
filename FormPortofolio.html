@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Form Portofolio</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>Form Portofolio Inputan</legend>
+
+            <div>
+                <label for="nama-lengkap">Nama Lengkap : </label> <br />
+                <input type="text" nama="nama_lengkap"> <br />
+            </div>
+
+            <div>
+                <label for="alamat">Alamat : </label> <br />
+                <input type="text" nama="alamat"> <br />
+            </div>
+
+            <div>
+                <label for="tempat-lahir">Tempat Lahir : </label> <br />
+                <input type="text" nama="tempat_lahir"> <br />
+            </div>
+
+            <div>
+                <label for="tanggal-lahir">Tanggal Lahir : </label> <br />
+                <input type="date" nama="tanggal_lahir"> <br />
+            </div>
+
+            <div>
+                <label for="nomor hp">Nomor Hp : </label> <br />
+                <input type="text" nama="nomor_hp"> <br />
+            </div>
+                
+            <div>
+                <label for="email">Email : </label> <br />
+                <input type="text" nama="email"> <br />
+            </div>
+
+            <div>
+                <label for="password">Password : </label> <br />
+                <input type="text" nama="pasword"> <br />
+            </div>
+
+           <label for="nama-belakang">Jenis Kelamin : </label> <br />
+
+           <div>
+            <input id="laki-laki" type="radio" nama="jenis_kelamin">
+            <label for="laki-laki">Laki-laki</label>
+           </div>
+
+           <div>
+            <input id="perempuan" type="radio" nama="jenis_kelamin">
+            <label for="perempuan">Perempuan</label>
+           </div>
+
+           <div>
+                <label for="agama">Agama:</label>
+                <select id="agama" name="agama">
+                    <option value="islam">Islam</option>
+                    <option value="kristen">Kristen</option>
+                    <option value="katolik">Katolik</option>
+                    <option value="konghucu">Konghucu</option>
+                    <option value="hindu">Hindu</option>
+                    <option value="buddha">Buddha</option>
+                </select>
+           </div>
+
+           <label for="nama-belakang">Hobi :</label> <br />
+
+                <div>
+                    <input id="inggris" type="checkbox" nama="hobi" />
+                    <label for="membaca">Membaca</label>
+                </div>
+
+                 <div>
+                    <input id="arab" type="checkbox" nama="hobi" />
+                    <label for="olahraga">Olahraga</label>
+                </div>
+
+                 <div>
+                    <input id="jerman" type="checkbox" nama="hobi" />
+                    <label for="gaming">Gaming</label>
+                </div>
+
+                <p>
+                    <input type="submit" nama="submit" value="Submit" />
+                </p>
+        </fieldset>
+    </form>
+</body>
+</html>
